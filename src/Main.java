@@ -1,15 +1,24 @@
+import java.time.LocalDate;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        prodejceMrkve prodejce1 = new prodejceMrkve();
+        prodejceMrkve prodejce2 = new prodejceMrkve();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        prodejce1.setName("Honza");
+        prodejce1.setDateOfBirth(LocalDate.of(2001, 9, 24));
+        prodejce1.setContracts(3);
+        prodejce1.setCarrotsSold(6.3);
+        prodejce1.setSenior(false);
+
+        prodejce2.setName("Adam");
+        prodejce1.setDateOfBirth(LocalDate.of(1992, 5, 15));
+        prodejce1.setContracts(7);
+        prodejce1.setCarrotsSold(16.7);
+        prodejce1.setSenior(true);
+
+        System.out.println("Jmena prodejcu: " + prodejce1.getName() + ", " + prodejce2.getName());
     }
 }
